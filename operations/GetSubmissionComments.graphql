@@ -1,0 +1,54 @@
+# "Get all inline and overall comments for a submission"
+query GetSubmissionComments($id: ID!) {
+  submission(id: $id) {
+    id
+    title
+    inline_comments {
+      id
+      content
+      from
+      to
+      created_by {
+        id
+        name
+      }
+      created_at
+      style_criteria {
+        id
+        name
+        icon
+      }
+      replies {
+        id
+        content
+        created_by {
+          id
+          name
+        }
+        created_at
+        parent_id
+        reply_to_id
+      }
+    }
+    overall_comments {
+      id
+      content
+      created_by {
+        id
+        name
+      }
+      created_at
+      replies {
+        id
+        content
+        created_by {
+          id
+          name
+        }
+        created_at
+        parent_id
+        reply_to_id
+      }
+    }
+  }
+}

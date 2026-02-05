@@ -1,0 +1,6 @@
+# Local config with tokens
+config.local.yaml
+*.local.yaml
+
+# Server logs
+*.log

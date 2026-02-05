@@ -1,0 +1,12 @@
+# "Invite a review coordinator to a submission by email"
+mutation InviteReviewCoordinator($input: inviteSubmissionUserInput!) {
+  inviteReviewCoordinator(input: $input) {
+    id
+    title
+    review_coordinators {
+      id
+      name
+      email
+    }
+  }
+}

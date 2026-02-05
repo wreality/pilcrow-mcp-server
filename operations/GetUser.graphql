@@ -1,0 +1,13 @@
+# "Get a specific user by ID"
+query GetUser($id: ID!) {
+  user(id: $id) {
+    id
+    name
+    username
+    email
+    created_at
+    roles {
+      name
+    }
+  }
+}

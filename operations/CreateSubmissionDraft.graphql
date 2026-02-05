@@ -1,0 +1,13 @@
+# "Create a new draft submission for a publication"
+mutation CreateSubmissionDraft($input: CreateSubmissionDraftInput!) {
+  createSubmissionDraft(input: $input) {
+    id
+    title
+    status
+    created_at
+    publication {
+      id
+      name
+    }
+  }
+}

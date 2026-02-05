@@ -1,0 +1,32 @@
+# Apollo MCP Server Configuration for Pilcrow
+# See: https://www.apollographql.com/docs/apollo-mcp-server/config-file
+
+# GraphQL endpoint
+endpoint: "https://pilcrow.lndo.site/graphql"
+
+# Authentication headers - replace YOUR_TOKEN with your Sanctum token
+headers:
+  Authorization: "Bearer YOUR_TOKEN"
+  Accept: "application/json"
+
+# Schema configuration - fetch via introspection from the endpoint
+schema:
+  source: introspection
+
+# Operations configuration - use local files
+operations:
+  source: local
+  paths:
+    - "./operations/"
+
+# Enable mutations (disabled by default for safety)
+overrides:
+  mutation_mode: "explicit"
+
+# Redirect logs to a file to prevent interference with stdio transport
+logging:
+  filepath: "./apollo-mcp.log"
+
+# Transport - use stdio for Claude Desktop/Code
+transport:
+  type: stdio

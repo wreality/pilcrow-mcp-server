@@ -1,0 +1,12 @@
+# "Update the content body of a submission"
+mutation UpdateSubmissionContent($input: UpdateSubmissionContent!) {
+  updateSubmissionContent(input: $input) {
+    id
+    title
+    content {
+      id
+      data
+      modified_at
+    }
+  }
+}

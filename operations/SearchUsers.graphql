@@ -1,0 +1,16 @@
+# "Search for users by name or email"
+query SearchUsers($term: String!, $first: Int = 10, $page: Int) {
+  userSearch(term: $term, first: $first, page: $page) {
+    data {
+      id
+      name
+      username
+      email
+    }
+    paginatorInfo {
+      total
+      currentPage
+      lastPage
+    }
+  }
+}

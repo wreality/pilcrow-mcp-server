@@ -1,0 +1,9 @@
+# "Update an existing submission's title or status"
+mutation UpdateSubmission($input: UpdateSubmissionInput!) {
+  updateSubmission(input: $input) {
+    id
+    title
+    status
+    updated_at
+  }
+}

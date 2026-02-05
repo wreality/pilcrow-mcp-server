@@ -1,0 +1,20 @@
+# "List all submissions with pagination"
+query ListSubmissions($first: Int = 100, $page: Int) {
+  submissions(first: $first, page: $page) {
+    data {
+      id
+      title
+      status
+      created_at
+      publication {
+        id
+        name
+      }
+    }
+    paginatorInfo {
+      total
+      currentPage
+      lastPage
+    }
+  }
+}

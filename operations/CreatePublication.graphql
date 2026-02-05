@@ -1,0 +1,10 @@
+# "Create a new publication"
+mutation CreatePublication($publication: CreatePublicationInput!) {
+  createPublication(publication: $publication) {
+    id
+    name
+    is_publicly_visible
+    is_accepting_submissions
+    created_at
+  }
+}

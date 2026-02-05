@@ -1,0 +1,15 @@
+# "Get the currently authenticated user's profile and roles"
+query GetCurrentUser {
+  currentUser {
+    id
+    name
+    username
+    email
+    email_verified_at
+    created_at
+    updated_at
+    roles {
+      name
+    }
+  }
+}

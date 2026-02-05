@@ -1,0 +1,35 @@
+# "Get detailed information about a specific submission including content and assigned users"
+query GetSubmission($id: ID!) {
+  submission(id: $id) {
+    id
+    title
+    status
+    created_at
+    updated_at
+    effective_role
+    content {
+      id
+      data
+      created_at
+    }
+    publication {
+      id
+      name
+    }
+    submitters {
+      id
+      name
+      email
+    }
+    reviewers {
+      id
+      name
+      email
+    }
+    review_coordinators {
+      id
+      name
+      email
+    }
+  }
+}

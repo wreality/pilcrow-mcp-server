@@ -1,0 +1,10 @@
+# "Update an existing publication"
+mutation UpdatePublication($publication: UpdatePublicationInput!) {
+  updatePublication(publication: $publication) {
+    id
+    name
+    is_publicly_visible
+    is_accepting_submissions
+    updated_at
+  }
+}

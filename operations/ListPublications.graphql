@@ -1,0 +1,17 @@
+# "List all publications with optional filters for visibility and submission status"
+query ListPublications($is_publicly_visible: Boolean, $is_accepting_submissions: Boolean, $first: Int = 10, $page: Int) {
+  publications(is_publicly_visible: $is_publicly_visible, is_accepting_submissions: $is_accepting_submissions, first: $first, page: $page) {
+    data {
+      id
+      name
+      is_publicly_visible
+      is_accepting_submissions
+      created_at
+    }
+    paginatorInfo {
+      total
+      currentPage
+      lastPage
+    }
+  }
+}

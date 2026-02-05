@@ -1,0 +1,19 @@
+# "Get detailed information about a specific publication"
+query GetPublication($id: ID!) {
+  publication(id: $id) {
+    id
+    name
+    is_publicly_visible
+    is_accepting_submissions
+    home_page_content
+    new_submission_content
+    created_at
+    updated_at
+    style_criterias {
+      id
+      name
+      description
+      icon
+    }
+  }
+}
